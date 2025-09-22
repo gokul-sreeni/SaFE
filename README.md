@@ -2,14 +2,14 @@ Women often face hidden surveillance, harassment, and unsafe environments, but l
 
 Features:
 
-Hidden Camera & Device Detection: AI scans surroundings with AR highlights.
+1. Hidden Camera & Device Detection: AI scans surroundings with AR highlights.
 
-Auto Evidence Mode: Records video, audio, GPS, Wi-Fi IDs; encrypts & uploads.
+2. Auto Evidence Mode: Records video, audio, GPS, Wi-Fi IDs; encrypts & uploads.
 
-Harassment Alerts: Detects distress in voice/emotion → auto SOS trigger.
+3. Harassment Alerts: Detects distress in voice/emotion → auto SOS trigger.
 
-One-Click SOS: Activates all safety systems instantly.
+4. One-Click SOS: Activates all safety systems instantly.
 
-Risk Score & Safe Routes: AI suggests safest path using crime data & heatmaps.
+5. Risk Score & Safe Routes: AI suggests safest path using crime data & heatmaps.
 
-Encrypted Cloud Vault: Tamper-proof legal evidence for authorities.
+6. Encrypted Cloud Vault: Tamper-proof legal evidence for authorities.
