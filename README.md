@@ -1,0 +1,1 @@
+Women often face hidden surveillance, harassment, and unsafe environments, but lack a reliable, real-time solution that can proactively detect threats, capture tamper-proof evidence, and ensure immediate safety support.
